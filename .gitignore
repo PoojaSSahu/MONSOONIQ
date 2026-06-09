@@ -1,0 +1,40 @@
+# =============================================================
+# MonsoonIQ – Git Ignore Rules
+# =============================================================
+
+# ── Secrets – NEVER commit these ──────────────────────────
+.env
+*.env
+.env.*
+# Allow the example template (contains no real secrets)
+!.env.example
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+
+# ── Virtual environments ───────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── IDEs & editors ────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# ── Logs & temp files ─────────────────────────────────────
+*.log
+*.tmp
+*.bak
